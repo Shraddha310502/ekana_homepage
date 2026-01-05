@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        .main{
+              width: 100%;
+              height: 100vh;
+
+         }
+
+         .navbar{
+            background-color: #fff;
+            width: 100%;
+            height: 60px;
+            margin: auto;
+            padding: 10px;
+         }
+
+         .logo{
+             width: 400px;
+             float: left;
+             height: 70px;
+             padding-left: 20px;
+           }
+
+        img{
+            width:200px;
+        }
+
+        .menu{
+    
+            height: 70px;
+            float: left;
+        }
+
+        ul{
+            float: left;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        ul li{
+    list-style: none;
+    margin-left: 62px;
+    margin-top: 20px;
+    font-size: 17px;
+}
+
+ul li a{
+    text-decoration: none;
+    color:black;
+    font-family: Arial;
+    /* font-weight: bold; */
+    transition: 0.4s ease-in-out;
+}
+
+ul li a:hover{
+    color:crimson;
+}
+
+.content{
+         width:100%;
+         height: 80vh;
+         background-color: navy;         
+}
+
+.top{
+     padding-top: 50px;
+     padding-left: 70px;
+}
+.con_1{
+    color: rgba(255, 255, 255, 0.826);
+    font-size: 25px;
+    padding-left:50px;
+    padding-top: 100px;
+    font-family:Arial;
+}
+
+.para{
+    text-transform: uppercase;
+    font-weight: bold;
+    color:#fff;
+    padding-left: 50px;
+    font-family: Arial;
+}
+
+.btn{
+    background-color: crimson;
+    color: #fff;
+    padding: 20px 50px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-left: 50px;
+    margin-top: 20px;
+    transition: 0.4s ease-in-out;
+    text-transform: uppercase;
+    
+}
+
+.form{
+    width: 460px;
+    height: 470px;
+    background-color: #fff;
+    position: absolute;
+    top: 50%;
+    left: 73%;
+    transform: translate(-50%, -50%);
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 10px;
+    
+}
+
+ .heading{
+    font-size: 17px;
+    font-weight: bold;
+    color:rgb(13, 13, 255);
+    padding-top: 10px;
+    text-align: center;
+    font-family: Arial;
+    word-spacing: 5px;
+ }
+
+ .paragraph{
+    font-size: 15px;
+    color:black;
+    text-align: center;
+    font-family: Arial;
+    margin-top: 10px;
+ }
+
+
+.form input{
+    width: 400px;
+    height: 25px;
+    border: 1px solid #d3ccc5;
+    outline:none;
+    color: black;  
+    letter-spacing: 1px;
+    margin-top: 15px;
+    font-family: sans-serif;
+    margin-left: 30px;
+    border-radius: 5px;
+    padding: 3px;
+
+ }
+
+ input:focus {
+  border-color: red;
+}
+
+textarea:focus{
+    border-color: red;
+}
+
+
+::placeholder{
+    
+    font-family: Arial;
+    font-size: 11px;
+}
+
+ select{
+    width: 410px;
+    height: 25px;
+    border: 1px solid #d3ccc5;
+    outline:none;
+    color: black;  
+    letter-spacing: 1px;
+    margin-top: 15px;
+    font-family: sans-serif;
+    margin-left: 30px;
+    border-radius: 5px;
+    padding: 5px;
+    
+ }
+
+ option{
+    font-size: 11px;
+ }
+
+ textarea{
+    width: 400px;
+    height: 80px;
+    border: 1px solid #d3ccc5;
+    outline:none;
+    color: black;  
+    letter-spacing: 1px;
+    margin-top: 15px;
+    font-family: sans-serif;
+    margin-left: 30px;
+    border-radius: 5px;
+    padding: 5px;
+ }
+
+
+ .btn_1{
+    background-color: crimson;
+    color: #fff;
+    padding: 12px 50px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-left: 33%;
+    margin-top: 20px;
+    transition: 0.4s ease-in-out;
+    
+ }
+
+ .footer p{
+    text-align: center;
+    padding: 10px;
+ }
+
+ 
+
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- navbar start -->
+         <div class="navbar">
+            <div class="logo">
+                <img src="ekanalogo.png" alt="No image found">
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Technologies</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Industrial Training</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+         </div>
+            <!-- navbar end -->
+
+            <!-- slider start -->
+        <div class="content">
+            <div class="top">
+            <p class="con_1">Ekana Technologies</p>
+            <br>
+            <h1 class="para">WE ARE HERE TO MAKE <br> YOUR IDEA'S</h1>
+            <br>
+            <button class="btn">Know More</button>
+            </div>
+            <div class="form">
+                <p class="heading">LOOKING FOR A PROJECT DEVELOPMENT</p>
+                <p class="paragraph">Please fill the form below to contact us</p>
+                
+              <input type="text" class="form-content" placeholder="First Name" required><br>
+              <input type="text" class="form-content" placeholder="Last Name" required><br>
+              <input type="email" class="form-content" placeholder="Your Email" required><br>
+              <input type="text" class="form-content" placeholder="Phone Number" required><br>
+              <select placeholder="This question is about...">
+                <option >This question is about...</option>
+                <option >Web Development</option>
+                <option >App Development</option>
+                <option >Digital Marketing</option>
+                <option >Buisness Strategies</option>
+                <option >Other</option>
+              </select>
+               <br>
+               <textarea name="" id="" placeholder="I have a question..." rows="5" cols="12"></textarea>
+               <button class="btn_1">Submit</button>
+            </div>
+        </div>
+        <!-- slider end -->
+         <!-- footer start -->
+        <div class="footer">
+            <p>&copy; 2025 Ekana Technologies. All rights reserved.</p>
+         <!-- footer end -->
+    </div>
+</body>
+</html>
